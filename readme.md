@@ -1,7 +1,7 @@
 # Custom Precinct Shapefiles
 
 ### Purpose
-There are many ways that Senate campaigns use the concept of a voting precinct. In many cases, this constitutes the best and most granular geographic concept for a voting result - which means that it becomes the cornerstone of election projection, score validation, and score correction in both live scenarios (e.g., election night reporting) and general analysis (e.g., logit swinging support scores to match actual precinct results).
+There are many ways that campaigns use the concept of a voting precinct. In many cases, this constitutes the best and most granular geographic concept for a voting result - which means that it becomes the cornerstone of election projection, score validation, and score correction in both live scenarios (e.g., election night reporting) and general analysis (e.g., logit swinging support scores to match actual precinct results).
 
 In the cases mentioned above, precision in the concept of a precinct is crucial; it is our best lever to accurately impute many characteristics to a person, and guess their support level for our candidates. For this reason, precinct tracking and collection of up-to-date precinct shapefiles is a constant challenge for state parties and campaigns.
 
